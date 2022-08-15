@@ -1,6 +1,6 @@
-* 1.  Eleven kan anvende et programmeringssprog til at udarbejde mindre konsolprogrammer, herunder fejlfinde og teste dem.  
-* 2.  Eleven kan vælge en hensigtsmæssig datatype til en opgave.  
-* 3.  Eleven kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.  
+1.  Eleven kan anvende et programmeringssprog til at udarbejde mindre konsolprogrammer, herunder fejlfinde og teste dem.  
+2.  Eleven kan vælge en hensigtsmæssig datatype til en opgave.  
+3.  Eleven kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.  
 4.  Eleven kan erklære og anvende simple metoder.
 5.  Eleven kan diagrammere sit arbejde.  
 6.  Eleven kan benytte forskellige kontrolstrukturer.  
