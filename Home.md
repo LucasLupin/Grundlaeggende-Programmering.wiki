@@ -4,3 +4,4 @@
 ### **Grundlæggende-Programmerings Opgaver :**
 
 * [Producent](https://github.com/LucasLupin/Grundlaeggende-Programmering/tree/main/Procent)
+* [GrProg2](https://github.com/LucasLupin/Grundlaeggende-Programmering/tree/main/GrProg2)
