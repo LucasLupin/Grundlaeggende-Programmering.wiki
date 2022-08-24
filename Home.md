@@ -8,3 +8,4 @@
 * [Grundlæggende-Programmering](https://github.com/LucasLupin/Grundlaeggende-Programmering/tree/main/Grundlaeggende-Programmering)
 * [TicketSale](https://github.com/LucasLupin/Grundlaeggende-Programmering/tree/main/BilletSalg)
 * [Hangman](https://github.com/LucasLupin/Grundlaeggende-Programmering/wiki/Hangman-Links)
+* [Person with Properties (get/set)](https://github.com/LucasLupin/Grundlaeggende-Programmering/tree/main/PersonObjekter)
